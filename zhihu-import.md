@@ -6,11 +6,11 @@
 
 飞行平台可以建模为刚体运动，共有 6 个自由度。以飞行方向、垂直方向和高度方向构成正交坐标系，分别定义三个轴向上的平动和转动。
 
-![飞行平台的平动](https://cdn.jsdelivr.net/gh/QwerRobin/zhihu-motion-compensation@main/assets/image1.png)
+![飞行平台的平动](https://ghproxy.net/https://raw.githubusercontent.com/QwerRobin/zhihu-motion-compensation/main/assets/image1.png)
 
 *图 1　飞行平台的平动*
 
-![飞行平台的滚动](https://cdn.jsdelivr.net/gh/QwerRobin/zhihu-motion-compensation@main/assets/image2.png)
+![飞行平台的滚动](https://ghproxy.net/https://raw.githubusercontent.com/QwerRobin/zhihu-motion-compensation/main/assets/image2.png)
 
 *图 2　飞行平台的滚动*
 
@@ -190,11 +190,11 @@ $$
 
 一次相位误差会使压缩后冲激响应的位置发生偏移，同时也会影响峰值。
 
-![LFM 信号的一次相位误差曲线](https://cdn.jsdelivr.net/gh/QwerRobin/zhihu-motion-compensation@main/assets/image29.png)
+![LFM 信号的一次相位误差曲线](https://ghproxy.net/https://raw.githubusercontent.com/QwerRobin/zhihu-motion-compensation/main/assets/image29.png)
 
 *图 3　LFM 信号的一次相位误差曲线*
 
-![一次相位误差下的整体匹配滤波压缩结果](https://cdn.jsdelivr.net/gh/QwerRobin/zhihu-motion-compensation@main/assets/image30.png)
+![一次相位误差下的整体匹配滤波压缩结果](https://ghproxy.net/https://raw.githubusercontent.com/QwerRobin/zhihu-motion-compensation/main/assets/image30.png)
 
 *图 4　一次相位误差下的整体匹配滤波压缩结果*
 
@@ -202,11 +202,11 @@ $$
 
 二次相位误差会导致主瓣展宽，使图像散焦。
 
-![LFM 信号的二次相位误差曲线](https://cdn.jsdelivr.net/gh/QwerRobin/zhihu-motion-compensation@main/assets/image31.png)
+![LFM 信号的二次相位误差曲线](https://ghproxy.net/https://raw.githubusercontent.com/QwerRobin/zhihu-motion-compensation/main/assets/image31.png)
 
 *图 5　LFM 信号的二次相位误差曲线*
 
-![二次相位误差下的整体匹配滤波压缩结果](https://cdn.jsdelivr.net/gh/QwerRobin/zhihu-motion-compensation@main/assets/image32.png)
+![二次相位误差下的整体匹配滤波压缩结果](https://ghproxy.net/https://raw.githubusercontent.com/QwerRobin/zhihu-motion-compensation/main/assets/image32.png)
 
 *图 6　二次相位误差下的整体匹配滤波压缩结果*
 
@@ -214,11 +214,11 @@ $$
 
 三次相位误差会导致压缩后的峰值偏移，并使旁瓣不对称。
 
-![LFM 信号的三次相位误差曲线](https://cdn.jsdelivr.net/gh/QwerRobin/zhihu-motion-compensation@main/assets/image33.png)
+![LFM 信号的三次相位误差曲线](https://ghproxy.net/https://raw.githubusercontent.com/QwerRobin/zhihu-motion-compensation/main/assets/image33.png)
 
 *图 7　LFM 信号的三次相位误差曲线*
 
-![三次相位误差下的整体匹配滤波压缩结果](https://cdn.jsdelivr.net/gh/QwerRobin/zhihu-motion-compensation@main/assets/image34.png)
+![三次相位误差下的整体匹配滤波压缩结果](https://ghproxy.net/https://raw.githubusercontent.com/QwerRobin/zhihu-motion-compensation/main/assets/image34.png)
 
 *图 8　三次相位误差下的整体匹配滤波压缩结果*
 
@@ -228,7 +228,7 @@ $$
 
 Along-track 方向的运动误差会使每次发射、接收信号时的位置偏离均匀采样位置，导致相邻两次发射信号之间的距离差不相等。
 
-![Along-track 运动误差对方位向采样的影响](https://cdn.jsdelivr.net/gh/QwerRobin/zhihu-motion-compensation@main/assets/image35.png)
+![Along-track 运动误差对方位向采样的影响](https://ghproxy.net/https://raw.githubusercontent.com/QwerRobin/zhihu-motion-compensation/main/assets/image35.png)
 
 *图 9　Along-track 运动误差对方位向采样的影响*
 
@@ -236,7 +236,7 @@ Along-track 方向的运动误差会使每次发射、接收信号时的位置�
 
 LOS 方向的运动误差会使目标与平台之间的距离偏离理想距离，从而偏离理想的距离徙动轨迹，造成距离徙动误差。
 
-![LOS 运动误差对距离徙动轨迹的影响](https://cdn.jsdelivr.net/gh/QwerRobin/zhihu-motion-compensation@main/assets/image36.png)
+![LOS 运动误差对距离徙动轨迹的影响](https://ghproxy.net/https://raw.githubusercontent.com/QwerRobin/zhihu-motion-compensation/main/assets/image36.png)
 
 *图 10　LOS 运动误差对距离徙动轨迹的影响*
 
@@ -250,7 +250,7 @@ $$
 
 是一个三元函数，这种特性称为运动误差的空变性。
 
-![真实轨迹与理想轨迹](https://cdn.jsdelivr.net/gh/QwerRobin/zhihu-motion-compensation@main/assets/image39.png)
+![真实轨迹与理想轨迹](https://ghproxy.net/https://raw.githubusercontent.com/QwerRobin/zhihu-motion-compensation/main/assets/image39.png)
 
 *图 11　真实轨迹与理想轨迹*
 
@@ -258,7 +258,7 @@ $$
 
 对于固定的慢时间，运动误差对成像平面上每一个点目标造成的斜距误差都不相同。
 
-![固定慢时间下不同点目标的斜距误差](https://cdn.jsdelivr.net/gh/QwerRobin/zhihu-motion-compensation@main/assets/image40.png)
+![固定慢时间下不同点目标的斜距误差](https://ghproxy.net/https://raw.githubusercontent.com/QwerRobin/zhihu-motion-compensation/main/assets/image40.png)
 
 *图 12　固定慢时间下不同点目标的斜距误差*
 
@@ -266,7 +266,7 @@ $$
 
 在固定方位位置上，选择具有不同最短斜距的采样点。在合成孔径时间内，斜距误差随时间 $\eta$ 和最短斜距 $R_0$ 变化。
 
-![固定目标方位位置](https://cdn.jsdelivr.net/gh/QwerRobin/zhihu-motion-compensation@main/assets/image43.png)
+![固定目标方位位置](https://ghproxy.net/https://raw.githubusercontent.com/QwerRobin/zhihu-motion-compensation/main/assets/image43.png)
 
 *图 13　固定目标方位位置*
 
@@ -274,6 +274,6 @@ $$
 
 选择具有相同最短斜距、不同方位位置的点目标。在合成孔径时间内，斜距误差随时间 $\eta$ 和方位位置 $x_{az}$ 变化。
 
-![固定目标最短斜距](https://cdn.jsdelivr.net/gh/QwerRobin/zhihu-motion-compensation@main/assets/image44.png)
+![固定目标最短斜距](https://ghproxy.net/https://raw.githubusercontent.com/QwerRobin/zhihu-motion-compensation/main/assets/image44.png)
 
 *图 14　固定目标最短斜距*
